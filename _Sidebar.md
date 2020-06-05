@@ -6,5 +6,5 @@
 * /discord
 * /web
 ## Mecanicas
-* Respawn de shulkers
+* [Respawn de shulkers](https://github.com/TheCoderGamer1000/TechIberia-Minecraft-Plugin/wiki/respawn-de-shulkers)
 * Chat mas estetico
