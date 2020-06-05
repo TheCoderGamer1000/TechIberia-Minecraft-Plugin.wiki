@@ -3,7 +3,7 @@
 ## Comandos
 ### Principales:
 - [/tech](https://github.com/TheCoderGamer1000/TechIberia-Minecraft-Plugin/wiki/-tech)
-- /rango
+- [/rango](https://github.com/TheCoderGamer1000/TechIberia-Minecraft-Plugin/wiki/rango)
 
 ### Secundarios
 - /discord
